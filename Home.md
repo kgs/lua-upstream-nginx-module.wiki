@@ -1,0 +1,1 @@
+TODO: add support for dynamic weight changes, based on: https://github.com/openresty/lua-upstream-nginx-module/pull/5/files
